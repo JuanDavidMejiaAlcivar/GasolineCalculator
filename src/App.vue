@@ -2,11 +2,9 @@
 // import MiComponente from './components/MiComponente.vue'
 //import RenderConditional from './components/RenderConditional.vue'
 //import CalculateYourAge from './CalculateYourAge.vue'
-import CalculateGasoline from './CalculateGasoline.vue'
+import index from './index.vue'
 </script>
 
 <template>
-<RenderConditional />
-<CalculateYourAge />
-<CalculateGasoline />
+<index />
 </template>

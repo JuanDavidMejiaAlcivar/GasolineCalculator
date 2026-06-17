@@ -150,7 +150,7 @@ footer {
         <input id="galonValue" type="number" placeholder="3.312 $" v-model="gasolinePrice" />
     </div>
     <h4>Ing. Duck's Gasoline Calculator</h4>
-
+    
     <h6>Gasoline Calculator</h6>
     <div>
         <p>Enter the value of the Extra gasoline you wish to purchase:</p>
